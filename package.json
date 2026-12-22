@@ -1,0 +1,12 @@
+{
+  "name": "fog-about",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOG ABOUT \u2014 the home of the Fog projects",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
