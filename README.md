@@ -8,6 +8,7 @@ A responsive project-directory website for the FOG project collection.
 - FOGLINE BROWSER — https://github.com/both00/fogline/releases
 - FOGLINEBLOX — https://foglineblox.onrender.com/
 - FOG CLICKER — https://github.com/both00/Fog-clicker/releases
+- FOG TYPE RUSH — https://fog-type-rush.onrender.com/
 - VOCALREAD — https://ratanak114ly-hue.github.io/vocalread-website/ (Ratanak's project)
 
 ## Team
